@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepulse-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.5</title>
+      <pubDate>Wed, 02 Dec 2026 10:42:55 GMT</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>**OnePulse 1.0.5**</p><ul><li>**Heart rate in every workout** (with Apple Watch, or any heart-rate strap that writes to Health):</li><li>Each set shows its peak heart rate and how far it came down in the first minute of rest: a quick read on recovery and whether to rest longer.</li><li>Finished workouts show average and peak heart rate.</li><li>The finish screen suggests how hard the workout was (1–10) from your heart rate; move the slider to rate it yourself.</li><li>**Apple Watch:** a workout started on the iPhone connects to the Watch again, instead of the Watch staying on &quot;Connecting to iPhone…&quot;.</li><li>**Guided workouts:** spoken cues keep going with the iPhone locked, in a way that no longer relies on background audio tricks.</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepulse-releases/releases/download/v1.0.5/OnePulse-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="rLJcnqWYxW8BThNdS7CmryzEpTe1FuUAaFYO4JVqXP/+b1J6MEh05OGfFJkG2BXX4ANWxUB3VMXcK3Rik6UPAg==" length="36404729"/>
+    </item>
+    <item>
       <title>Version 1.0.4</title>
       <pubDate>Sat, 28 Nov 2026 15:44:24 GMT</pubDate>
       <sparkle:version>48</sparkle:version>
