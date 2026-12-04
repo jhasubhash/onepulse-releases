@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepulse-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.9</title>
+      <pubDate>Fri, 04 Dec 2026 17:33:34 GMT</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Starting a workout no longer freezes the app.</li><li>Workouts started on the iPhone show on Apple Watch again, and Discard on the Watch reaches the iPhone.</li><li>iPhone: your workouts, plans, goals and records are kept on the iPhone outside the app, so they come back after deleting and reinstalling OnePulse.</li><li>Sync: a reinstalled iPhone and the Mac sync again.</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepulse-releases/releases/download/v1.0.9/OnePulse-1.0.9.dmg" type="application/octet-stream" sparkle:edSignature="+yZa5ufCbPK3hBbTsd0a1BXPiPHK1xVFUhdZ54W+gjFLn0R5TuN3WNnX9XB0gIdP8AtYz2P8Yma2ymEH9Oh7BA==" length="36428397"/>
+    </item>
+    <item>
       <title>Version 1.0.8</title>
       <pubDate>Fri, 04 Dec 2026 17:03:43 GMT</pubDate>
       <sparkle:version>54</sparkle:version>
