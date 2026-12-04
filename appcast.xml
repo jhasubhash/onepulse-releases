@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepulse-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.8</title>
+      <pubDate>Fri, 04 Dec 2026 17:03:43 GMT</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Sync: a reinstalled iPhone and the Mac now sync again. When both had a lot to send each other, the sync stalled and nothing arrived.</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepulse-releases/releases/download/v1.0.8/OnePulse-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="pKZCKIfSC2IYsV+liWW45exgXBAEW1hl/0NxCJfnHuEfgI+kvKNdWGj7eC92MamAgsqaRnFsDLmpFI1H6ZLZDg==" length="36415430"/>
+    </item>
+    <item>
       <title>Version 1.0.5</title>
       <pubDate>Wed, 02 Dec 2026 10:42:55 GMT</pubDate>
       <sparkle:version>51</sparkle:version>
