@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepulse-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.11</title>
+      <pubDate>Mon, 07 Dec 2026 02:20:05 GMT</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Sleep matches Apple Health: an afternoon nap no longer adds to the night&#x27;s time asleep, bedtime or efficiency.</li><li>The night card sits above the range, which no longer changes it. Point at a night on a chart to see it there, click it to keep it, and click elsewhere to go back to last night.</li><li>Fixes a crash on the Summary page.</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepulse-releases/releases/download/v1.0.11/OnePulse-1.0.11.dmg" type="application/octet-stream" sparkle:edSignature="riDk58T9LiakAIIItsv1ExJsml4ohFroajrjqMoh40rUY8LKqhibrirQyPaaH3lrvagtL8gVxaW1hLzK5oxODQ==" length="36696698"/>
+    </item>
+    <item>
       <title>Version 1.0.10</title>
       <pubDate>Sun, 06 Dec 2026 15:01:44 GMT</pubDate>
       <sparkle:version>58</sparkle:version>
